@@ -1,0 +1,6 @@
+*.pyc
+checkpoints
+editing
+generation
+MagiCodec
+taming-transformers
